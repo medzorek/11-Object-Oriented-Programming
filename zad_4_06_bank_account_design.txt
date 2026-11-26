@@ -1,0 +1,13 @@
+Object: bank account.
+States (attributes): number (26 digits), balance (initially PLN 0).
+Behaviors (methods): deposit money, withdraw money, display account information.
+Class sketch:
+class BankAccount:
+    def __init__(self, number):
+        pass
+    def deposit(self, amount):
+        pass
+    def withdraw(self, amount):
+        pass
+    def show_balance(self):
+        pass
